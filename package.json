@@ -1,0 +1,22 @@
+{
+  "name": "shop-ai",
+  "private": true,
+  "version": "0.1.0",
+  "description": "React + Firebase shop with an AI assistant that can act on live data",
+  "scripts": {
+    "setup": "npm --prefix server install && npm --prefix web install",
+    "dev": "concurrently --kill-others-on-fail -n server,web -c auto \"npm --prefix server run dev\" \"npm --prefix web run dev\"",
+    "seed": "npm --prefix server run seed --",
+    "make-admin": "npm --prefix server run make-admin --",
+    "check:rules": "npm --prefix server run check:rules",
+    "check:checkout": "npm --prefix server run check:checkout",
+    "eval:agent": "npm --prefix server run eval:agent --",
+    "chat": "npm --prefix server run chat --",
+    "test": "npm --prefix server test && npm --prefix web test",
+    "build": "npm --prefix web run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.0"
+  },
+  "engines": { "node": ">=20" }
+}

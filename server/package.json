@@ -1,0 +1,26 @@
+{
+  "name": "shop-ai-server",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "seed": "node scripts/seed.js",
+    "make-admin": "node scripts/make-admin.js",
+    "check:rules": "node scripts/check-rules.js",
+    "check:checkout": "node scripts/check-checkout.js",
+    "eval:agent": "node scripts/eval-agent.js",
+    "chat": "node scripts/chat.js",
+    "test": "node --test --test-concurrency=1"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "firebase-admin": "^13.0.0",
+    "helmet": "^8.0.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
